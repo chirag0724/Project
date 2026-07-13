@@ -1,7 +1,9 @@
-// api/redirect.js
-export default function handler(req, res) {
-  const target = "http://localhost:5000/hackaicon_ethiack_1337_lmao";
-
-  res.writeHead(302, { Location: target });
-  res.end();
-}
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="refresh" content="0;url=http://localhost:5000/hackaicon_ethiack_1337_lmao">
+</head>
+<body>
+Redirecting...
+</body>
+</html>
